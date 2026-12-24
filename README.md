@@ -64,5 +64,144 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Birth Chart API is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
-- https://birthchartapi.com/
+Birth Chart API provides a Western astrology service that returns detailed natal chart data in JSON format. Developers can submit a birth date, time, and location to receive planetary positions, house cusps, aspects, and compatibility information. The API supports multiple house systems, offers free tier access with 1,000 calls per month, and paid plans for higher volume. Documentation includes quickstart guides, reference endpoints, error handling, rate limits, and example requests. The service is designed for integration into apps, websites, and personal projects that need astrological calculations.
+
+**Areas:** Astrology · API · Data · JSON · Western
+
+## Birth Chart API on APIs.io
+
+Everything profiled for Birth Chart API is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/birthchartapi-com/](https://apis.io/providers/birthchartapi-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (9)
+
+- [Birth Chart API Composite API](https://apis.io/apis/birthchartapi-com/birthchartapi-com-composite-api/) — The Composite API from Birth Chart API, for composite.
+- [Birth Chart API Natal core API](https://apis.io/apis/birthchartapi-com/birthchartapi-com-natal-core-api/) — The Natal core API from Birth Chart API, for natal core.
+- [Birth Chart API Natal, more API](https://apis.io/apis/birthchartapi-com/birthchartapi-com-natal-more-api/) — The Natal, more API from Birth Chart API, for natal, more.
+- [Birth Chart API Persona API](https://apis.io/apis/birthchartapi-com/birthchartapi-com-persona-api/) — The Persona API from Birth Chart API, for persona.
+- [Birth Chart API Places API](https://apis.io/apis/birthchartapi-com/birthchartapi-com-places-api/) — The Places API from Birth Chart API, for places.
+- [Birth Chart API Progressions API](https://apis.io/apis/birthchartapi-com/birthchartapi-com-progressions-api/) — The Progressions API from Birth Chart API, for progressions.
+- [Birth Chart API Returns and prenatal API](https://apis.io/apis/birthchartapi-com/birthchartapi-com-returns-and-prenatal-api/) — The Returns and prenatal API from Birth Chart API, for returns and prenatal.
+- [Birth Chart API Synastry and compatibility API](https://apis.io/apis/birthchartapi-com/birthchartapi-com-synastry-and-compatibility-api/) — The Synastry and compatibility API from Birth Chart API, for synastry and compatibility.
+- [Birth Chart API Transits API](https://apis.io/apis/birthchartapi-com/birthchartapi-com-transits-api/) — The Transits API from Birth Chart API, for transits.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Birthchartapi Com Webhooks](https://apis.io/asyncapis/birthchartapi-com/birthchartapi-com-webhooks/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Birth Chart API Agentic Access](https://apis.io/agentic-access/birthchartapi-com/birthchartapi-com-agentic-access/)
+
+#### JSON Schema (2)
+
+The data models the API reads and writes.
+
+- [Fields](https://apis.io/schemas/birthchartapi-com/birthchartapi-com-fields/)
+- [Success](https://apis.io/schemas/birthchartapi-com/birthchartapi-com-success/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Birthchartapi Com Context](https://apis.io/jsonld/birthchartapi-com/birthchartapi-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Birth Chart API API Rules](https://apis.io/rules/birthchartapi-com/birthchartapi-com-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Birth Chart API Authentication](https://apis.io/security/birthchartapi-com/birthchartapi-com-authentication/)
+- [Birth Chart API Domain Security](https://apis.io/security/birthchartapi-com/birthchartapi-com-domain-security/)
+- [Birth Chart API Vulnerability Disclosure](https://apis.io/security/birthchartapi-com/birthchartapi-com-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Birth Chart API Plans Pricing](https://apis.io/plans/birthchartapi-com/birthchartapi-com-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://birthchartapi.com/)
+- [Documentation](https://birthchartapi.com/docs)
+- [Getting started](https://birthchartapi.com/docs/quickstart)
+- [API reference](https://birthchartapi.com/docs/reference)
+- [Pricing](https://birthchartapi.com/pricing)
+- [Sign up](https://birthchartapi.com/signup)
+- [Support](https://birthchartapi.com/contact)
+- [Changelog](https://birthchartapi.com/docs/changelog)
+- [Security](https://birthchartapi.com/docs/authentication#leak)
+- [Terms of service](https://birthchartapi.com/terms)
+- [Privacy policy](https://birthchartapi.com/privacy)
+- [Status](https://birthchartapi.com/status)
+
+## API Evangelist rating
+
+**Kin Score 67.8** — exemplar · rubric 0.27.0 · scored 2026-12-23
+
+| Facet | Score |
+|---|---|
+| Discoverability | 66.1 |
+| Contract quality | 67.6 |
+| Contract governance | 79.1 |
+| Operational transparency | 57.9 |
+| Developer ergonomics | 51.7 |
+| Access clarity | 73.2 |
+
+**Agent readiness 46.1** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | verified |
+| Event Surface Described | unknown |
+| Agent Skills | unknown |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | paginated |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 30.4** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/birthchartapi-com/](https://apis.io/providers/birthchartapi-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Birth Chart API: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/birthchartapi-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
